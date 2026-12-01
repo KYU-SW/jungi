@@ -1,0 +1,40 @@
+{
+  "environment": "Local / simulated Sheets",
+  "runtime": "v24.22.3",
+  "steps": [
+    {
+      "action": "세 계정 가입 뒤 빈 홈 확인",
+      "observed": {
+        "members": 3,
+        "posts": 0,
+        "products": 0
+      }
+    },
+    {
+      "action": "일반 회원이 환자의 글에 공감",
+      "observed": {
+        "title": "오늘 산책의 반환점은 충전선 끝",
+        "likes": 1
+      }
+    },
+    {
+      "action": "채팅방 참여 후 메시지 전송",
+      "observed": "오늘 메뉴는 뭐예요?"
+    },
+    {
+      "action": "모의 경매 입찰 후 현재가 조회",
+      "observed": 1500
+    },
+    {
+      "action": "연결 상대가 상태와 공유 일정 확인",
+      "observed": {
+        "signal": "휴식이 필요해요",
+        "event": "오후 면회"
+      }
+    },
+    {
+      "action": "연결 밖 일반 회원의 돌봄 대화 조회",
+      "observed": 403
+    }
+  ]
+}

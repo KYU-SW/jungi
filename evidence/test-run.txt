@@ -1,0 +1,3 @@
+Passed native Sheets setup/re-entry, accounts, throttling, sessions, live rows, formula safety, posts, rooms, bids, photo access, care consent/privacy/calendar/unlink, partial-write recovery.
+Passed first account empty state, settings persistence, phone and credentials, photo storage at maximum size, real changes, and resumable setup.
+Passed offline preview records and local web server signup, empty home, post and refresh.

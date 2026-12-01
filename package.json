@@ -1,0 +1,19 @@
+{
+  "name": "ginharu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node demo/server.cjs",
+    "test": "node tests/verify.cjs && node tests/scenario.cjs && node tests/demo.cjs",
+    "build": "node scripts/build.cjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "scheduler": "0.27.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
