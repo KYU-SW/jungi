@@ -1,0 +1,14 @@
+{
+  "previousSha256": "e5681490884392df4f3f524b9b6b5923e5f2d1763740b6c8171cc5704b1a2f56",
+  "tabsAdded": 9,
+  "preserved": [
+    "credentials",
+    "session",
+    "member id",
+    "post",
+    "care pair",
+    "schedule",
+    "script secret"
+  ],
+  "setupRuns": 2
+}

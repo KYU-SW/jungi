@@ -1,5 +1,11 @@
 # 긴하루
 
+**12월 3일 평가 후 보완본** · [평가 항목별 대응](docs/evaluation-response.md) · [유사 서비스 비교](docs/service-comparison.md) · [환자·보호자 조사와 기록지](docs/user-research.md) · [실제 Google 검증 절차·코드](docs/google-verification.md)
+
+로컬 자동 시험은 실행 기록을 포함합니다. 실제 Google 배포의 새 통합 시험과 사용자 조사 결과는 수집 전입니다. 기존 제출본에서 확장한 기능과 증거의 범위는 위 대응 문서에서 확인할 수 있습니다.
+
+**12월 2일 보완판** · 배포할 때 [설치하기.html](app/설치하기.html)을 내려받아 열면 전체 코드를 복사할 수 있습니다. 기존 스프레드시트와 같은 Apps Script 프로젝트에서 진행하세요. 운영자 지정, 돌봄 데이터 정리, 선택형 문자 인증과 시험 결과는 [업데이트 안내](docs/upgrade.md)에 있습니다.
+
 입원 생활에서 떠오른 농담은 여러 사람과 나누고, “지금은 쉬고 싶어요”라는 말은 연결한 보호자에게만 전할 수 있는 웹 앱입니다. 환자·보호자·일반사용자가 같은 소셜과 채팅방에 참여하고, 서로 연결을 수락한 환자와 보호자는 별도의 돌봄 공간을 씁니다.
 
 **기획·설계 및 배포 확인: 정서진** · Google Apps Script 웹 앱 · Google Sheets 저장 · React 화면
@@ -36,6 +42,8 @@ node demo/server.cjs
 node tests/verify.cjs
 node tests/scenario.cjs
 node tests/demo.cjs
+node tests/upgrade.cjs
+node tests/load.cjs
 ```
 
 첫 번째 명령은 초기화, 회원가입, 대화 권한, 경매 규칙, 부분 저장 실패 후 복구 등을 검사합니다. 두 번째 명령은 세 가상 계정으로 사용자 흐름을 재현하고 실제 반환값을 출력합니다. 이번 실행에서 가입 직후 회원 3명·글 0건을 확인했고, 1,000원 상품에 1,500원을 입찰한 뒤 현재가가 1,500원으로 바뀌었습니다. 돌봄 연결 밖의 일반 회원이 대화를 열면 서버가 403을 반환했습니다. [테스트 코드](tests/verify.cjs) · [실행 기록과 한계](docs/verification.md)

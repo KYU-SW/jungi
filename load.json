@@ -1,0 +1,74 @@
+{
+  "environment": "Loopback HTTP, single Node process, simulated Sheets and lock; one burst per operation, no Google quota measurement",
+  "rows": [
+    {
+      "clients": 5,
+      "requests": 20,
+      "latency": {
+        "home": {
+          "requests": 5,
+          "p95_ms": 4
+        },
+        "chat": {
+          "requests": 10,
+          "p95_ms": 4
+        },
+        "bid": {
+          "requests": 5,
+          "p95_ms": 4
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 5,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 4
+    },
+    {
+      "clients": 20,
+      "requests": 80,
+      "latency": {
+        "home": {
+          "requests": 20,
+          "p95_ms": 15
+        },
+        "chat": {
+          "requests": 40,
+          "p95_ms": 15
+        },
+        "bid": {
+          "requests": 20,
+          "p95_ms": 12
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 20,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 19
+    },
+    {
+      "clients": 50,
+      "requests": 200,
+      "latency": {
+        "home": {
+          "requests": 50,
+          "p95_ms": 48
+        },
+        "chat": {
+          "requests": 100,
+          "p95_ms": 45
+        },
+        "bid": {
+          "requests": 50,
+          "p95_ms": 48
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 50,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 49
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import {createRoot} from "react-dom/client";import Ginharu from "./Ginharu";createRoot(document.getElementById("root")).render(<Ginharu/>);

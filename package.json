@@ -1,10 +1,11 @@
 {
   "name": "ginharu",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "scripts": {
     "start": "node demo/server.cjs",
-    "test": "node tests/verify.cjs && node tests/scenario.cjs && node tests/demo.cjs",
+    "test": "node tests/verify.cjs && node tests/scenario.cjs && node tests/demo.cjs && node tests/upgrade.cjs && node tests/load.cjs && node tests/google-harness.cjs",
+    "test:accessibility": "node tests/accessibility.cjs",
     "build": "node scripts/build.cjs"
   },
   "dependencies": {

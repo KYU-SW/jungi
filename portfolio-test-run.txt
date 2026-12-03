@@ -1,0 +1,141 @@
+Passed native Sheets setup/re-entry, accounts, throttling, sessions, live rows, formula safety, posts, rooms, bids, photo access, care consent/privacy/calendar/unlink, partial-write recovery.
+Passed first account empty state, settings persistence, phone and credentials, photo storage at maximum size, real changes, and resumable setup.
+
+{
+  "environment": "Local / simulated Sheets",
+  "runtime": "v24.22.3",
+  "steps": [
+    {
+      "action": "세 계정 가입 뒤 빈 홈 확인",
+      "observed": {
+        "members": 3,
+        "posts": 0,
+        "products": 0
+      }
+    },
+    {
+      "action": "일반 회원이 환자의 글에 공감",
+      "observed": {
+        "title": "오늘 산책의 반환점은 충전선 끝",
+        "likes": 1
+      }
+    },
+    {
+      "action": "채팅방 참여 후 메시지 전송",
+      "observed": "오늘 메뉴는 뭐예요?"
+    },
+    {
+      "action": "모의 경매 입찰 후 현재가 조회",
+      "observed": 1500
+    },
+    {
+      "action": "연결 상대가 상태와 공유 일정 확인",
+      "observed": {
+        "signal": "휴식이 필요해요",
+        "event": "오후 면회"
+      }
+    },
+    {
+      "action": "연결 밖 일반 회원의 돌봄 대화 조회",
+      "observed": 403
+    }
+  ]
+}
+
+Passed offline preview records and local web server signup, empty home, post and refresh.
+
+{
+  "environment": "Synthetic Sheets, SMS stub, bundled Apps Script",
+  "passed": 11,
+  "steps": [
+    "기존 회원과 설치 키를 보존한 시트 확장",
+    "글·댓글 소유자 수정 및 삭제",
+    "숨김·차단 및 해제, 타인 설정 보호",
+    "중복 신고, 운영자 권한과 숨김 처리",
+    "저장 중 끊긴 메시지 재전송 및 방 나가기",
+    "요청자와 수락자의 최초 동의 교집합",
+    "돌봄 공유를 중지하면 조회·전송·홈 모두 반영",
+    "일정 수정 충돌·취소와 선택형 알림",
+    "연결 해제 즉시 차단과 보관기간 후 정리",
+    "복구키 재발급·일회 사용·다른 기기 로그아웃·탈퇴",
+    "선택형 문자 인증의 실패·승인·발송 제한·번호 변경"
+  ]
+}
+
+{
+  "environment": "Loopback HTTP, single Node process, simulated Sheets and lock; one burst per operation, no Google quota measurement",
+  "rows": [
+    {
+      "clients": 5,
+      "requests": 20,
+      "latency": {
+        "home": {
+          "requests": 5,
+          "p95_ms": 4
+        },
+        "chat": {
+          "requests": 10,
+          "p95_ms": 4
+        },
+        "bid": {
+          "requests": 5,
+          "p95_ms": 4
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 5,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 4
+    },
+    {
+      "clients": 20,
+      "requests": 80,
+      "latency": {
+        "home": {
+          "requests": 20,
+          "p95_ms": 14
+        },
+        "chat": {
+          "requests": 40,
+          "p95_ms": 12
+        },
+        "bid": {
+          "requests": 20,
+          "p95_ms": 38
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 20,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 19
+    },
+    {
+      "clients": 50,
+      "requests": 200,
+      "latency": {
+        "home": {
+          "requests": 50,
+          "p95_ms": 52
+        },
+        "chat": {
+          "requests": 100,
+          "p95_ms": 44
+        },
+        "bid": {
+          "requests": 50,
+          "p95_ms": 36
+        }
+      },
+      "unexpectedErrors": 0,
+      "messagesStored": 50,
+      "duplicateMessages": 0,
+      "acceptedEqualBids": 1,
+      "expectedBidConflicts": 49
+    }
+  ]
+}
+
+Passed Google verification procedure locally, opt-in gate, 9 checks and existing-user guard. Actual Google execution pending.
+

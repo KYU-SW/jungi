@@ -1,0 +1,9 @@
+{
+  "environment": "Server-rendered components and CSS theme tokens",
+  "labels": "signup, new post and comment",
+  "dialog": "named, close control named",
+  "status": "error, loading, message list, selected tab",
+  "themePairs": 28,
+  "minimumContrast": 7.64,
+  "manualFollowup": "TalkBack/VoiceOver, keyboard-only tab order, 200% zoom and real participant tasks"
+}
